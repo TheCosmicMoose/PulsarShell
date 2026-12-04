@@ -54,3 +54,5 @@ alias testping='ping -c 5 ping.archlinux.org'
 alias install="sudo pacman -S"
 # Enable services with systemd
 alias enable="sudo systemctl enable --now"
+# fish - add to ~/.config/fish/config.fish:
+string match -qr '^ghostel(,|$)' -- "$INSIDE_EMACS"; and source "$EMACS_GHOSTEL_PATH/etc/shell/ghostel.fish"
