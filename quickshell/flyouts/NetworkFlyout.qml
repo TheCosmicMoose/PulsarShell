@@ -4,11 +4,13 @@ import Quickshell
 import Quickshell.Io
 import Quickshell.Networking
 import "../theme"
+import "../services"
 import "common"
 
 // Network flyout:
 //   header: the connected network's name (or "Ethernet"), switch = Wi-Fi on/off
 //   upload / download speed, then local IP / gateway
+//   Tailscale: switch, logo, then the tailnet name or "Disconnected"
 //   known Wi-Fi networks: click to connect or disconnect
 //   other networks in range: click for Connect (and a password box if needed)
 // The Wi-Fi card scans while the flyout is open.
@@ -39,7 +41,10 @@ Column {
 
     // Scan while open.
     onWifiDeviceChanged: if (wifiDevice) wifiDevice.scannerEnabled = true
-    Component.onCompleted: if (wifiDevice) wifiDevice.scannerEnabled = true
+    Component.onCompleted: {
+        if (wifiDevice) wifiDevice.scannerEnabled = true
+        TailscaleService.refresh()
+    }
     Component.onDestruction: if (wifiDevice) wifiDevice.scannerEnabled = false
 
     spacing: Theme.barSpacing
@@ -145,6 +150,66 @@ Column {
         color: Theme.textSecondary
         font.family: Theme.fontFamily
         font.pointSize: Theme.fontSizeSmall
+    }
+
+    // Tailscale ------------------------------------------------------------------------
+    Row {
+        id: tailscaleRow
+        width: root.panelWidth
+        spacing: 10
+        topPadding: 4
+
+        ToggleSwitch {
+            anchors.verticalCenter: parent.verticalCenter
+            enabled: TailscaleService.installed && !TailscaleService.busy
+            // While switching, show where it's going.
+            checked: TailscaleService.busy ? !TailscaleService.connected : TailscaleService.connected
+            onToggled: TailscaleService.toggle()
+        }
+
+        TailscaleLogo {
+            anchors.verticalCenter: parent.verticalCenter
+            lit: TailscaleService.connected
+        }
+
+        Text {
+            anchors.verticalCenter: parent.verticalCenter
+            width: tailscaleRow.width - x
+            elide: Text.ElideRight
+            text: TailscaleService.statusText
+            color: TailscaleService.connected ? Theme.textPrimary : Theme.textBg
+            font.family: Theme.fontFamily
+            font.pointSize: Theme.fontSizePrimary
+        }
+    }
+
+    Text {
+        width: root.panelWidth
+        visible: TailscaleService.error !== ""
+        text: TailscaleService.error
+        wrapMode: Text.Wrap
+        color: Theme.highlightRed
+        font.family: Theme.fontFamily
+        font.pointSize: Theme.fontSizeSmall
+    }
+
+    // Tailscale's logo, a 3x3 grid of dots (Nerd Fonts has no glyph for it):
+    // the middle row and bottom middle dot are solid, the rest faint.
+    component TailscaleLogo: Grid {
+        id: logo
+        property bool lit: false
+        columns: 3
+        spacing: 2
+        Repeater {
+            model: 9
+            delegate: Rectangle {
+                required property int index
+                readonly property bool solid: (index >= 3 && index <= 5) || index === 7
+                width: 5; height: 5; radius: 2.5
+                color: logo.lit ? Theme.textPrimary : Theme.textBg
+                opacity: solid ? 1 : 0.3
+            }
+        }
     }
 
     Text {

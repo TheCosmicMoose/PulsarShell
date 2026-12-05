@@ -495,7 +495,7 @@ step_links() {
 # the next boot.
 step_services() {
     local svc failed=0
-    for svc in NetworkManager bluetooth power-profiles-daemon; do
+    for svc in NetworkManager bluetooth power-profiles-daemon tailscaled; do
         if systemctl is-enabled --quiet "$svc.service" 2>/dev/null; then
             ok "$svc is already enabled."
         elif sudo systemctl enable "$svc.service"; then
