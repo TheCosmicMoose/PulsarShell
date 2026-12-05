@@ -3,9 +3,12 @@ import Quickshell
 import Quickshell.Networking
 import "../../theme"
 import "../../flyouts"
+import "../../services"
 
 // Bar indicator for the network connection. Shows an icon for wired or Wi-Fi
 // (with signal strength), and a different one when there's no connection.
+// A small dot at the bottom right shows Tailscale: green connected, red not
+// (hidden when Tailscale isn't installed).
 Text {
     id: root
 
@@ -60,6 +63,17 @@ Text {
             return wifiBars[Math.min(4, Math.floor(wifiStrength * 5))]
         }
         return noNetwork
+    }
+
+    Rectangle {
+        visible: TailscaleService.installed && TailscaleService.checked
+        width: 6; height: 6; radius: 3
+        // Bottom right corner of the glyph.
+        x: (root.width + root.contentWidth) / 2 - width / 2 - 1
+        y: (root.height + root.contentHeight) / 2 - height - 3
+        color: TailscaleService.connected ? Theme.accentGreen : Theme.accentRed
+        border.width: 1
+        border.color: Theme.bgPrimary
     }
 
     // Click to open the network flyout beside this icon.
