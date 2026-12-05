@@ -11,7 +11,7 @@ I used Qwen 3.5 and Claude Opus 5.5 to assist with development, for both debuggi
     - Includes Gruvbox, Catpuccin Mocha, Tokyo Night, Nord, and Solarized Dark themes out of the box
     - Theme widget includes a toggle for the bar background for contrast
     - Double clicking the theme widget opens the wallpaper selector that maps to your Pictures/Wallpapers folder.
-    - Themes Quickshell, hyprland, kitty, nvim, fastfetch, starship, and Zen Browser.
+    - Themes Quickshell, hyprland, kitty, nvim, fastfetch, starship, luciole, and Zen Browser.
  - Fully functional flyout menus for audio, bluetooth, networking, theme changing, notifications and power (power includes your system power buttons: shutdown, suspend etc)
  - Weather widget that doesn't need any API keys, it just runs a simple go program, writes your location and weather to /.local/state/pulsar-shell and reads from the created jsons. Updates every 30 minutes through quickshell.
  - Notification daemon made with quickshell with a notification center.

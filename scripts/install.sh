@@ -14,6 +14,7 @@
 # Configs are symlinked from this repository, so keep the repository where it
 # is after installing. Files that the theme and display programs generate
 # (hypr/theme.lua, hypr/rules.lua, fastfetch, kitty/theme.conf, starship.toml,
+# luciole/colors.toml,
 # current_theme.json) are written into ~/.config by those programs instead,
 # so changing your theme never modifies the repository.
 #
@@ -333,6 +334,7 @@ step_backup() {
         backup_path "$CONFIG_HOME/$d" || return 1
     done
     backup_path "$CONFIG_HOME/starship.toml" || return 1
+    backup_path "$CONFIG_HOME/luciole/colors.toml" || return 1
     backup_path "$FISH_SYSTEM_DIR" sudo || return 1
     if $WITH_GREETD; then
         backup_path "/etc/greetd" sudo || return 1

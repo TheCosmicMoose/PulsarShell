@@ -16,6 +16,7 @@ import (
 	"pulsar_shell/internal/theme/fastfetch"
 	"pulsar_shell/internal/theme/hyprland"
 	"pulsar_shell/internal/theme/kitty"
+	"pulsar_shell/internal/theme/luciole"
 	"pulsar_shell/internal/theme/starship"
 	theme "pulsar_shell/internal/theme/thememgr"
 	"pulsar_shell/internal/theme/zen"
@@ -129,6 +130,16 @@ func main() {
 		fail(err)
 	}
 	files = append(files, outFile{"fastfetch logo.txt", logoPath, fastfetch.Logo(), ".logo-*.tmp"})
+	//Prep luciole theme (live-reloaded by luciole)
+	luciolePath, err := luciole.Path()
+	if err != nil {
+		fail(err)
+	}
+	lucioleConf, err := luciole.Render(t)
+	if err != nil {
+		fail(err)
+	}
+	files = append(files, outFile{"luciole colors.toml", luciolePath, lucioleConf, ".colors-*.tmp"})
 	// Add the other apps here the same way (starship, hyprland, and so on).
 
 	// The current theme file goes last, so anything watching it (Quickshell)
