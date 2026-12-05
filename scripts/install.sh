@@ -14,9 +14,9 @@
 # Configs are symlinked from this repository, so keep the repository where it
 # is after installing. Files that the theme and display programs generate
 # (hypr/theme.lua, hypr/rules.lua, fastfetch, kitty/theme.conf, starship.toml,
-# luciole/colors.toml,
-# current_theme.json) are written into ~/.config by those programs instead,
-# so changing your theme never modifies the repository.
+# luciole/colors.toml, current_theme.json) are written into ~/.config by
+# those programs instead, so changing your theme never modifies the
+# repository.
 #
 # Everything lives in functions and `main` runs from the last line, so bash
 # has read the whole file before anything runs. That matters for --update,
