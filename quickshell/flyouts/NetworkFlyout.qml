@@ -153,11 +153,15 @@ Column {
     }
 
     // Tailscale ------------------------------------------------------------------------
+    SectionLabel {
+        width: root.panelWidth
+        text: "VPN"
+    }
+
     Row {
         id: tailscaleRow
         width: root.panelWidth
         spacing: 10
-        topPadding: 4
 
         ToggleSwitch {
             anchors.verticalCenter: parent.verticalCenter
