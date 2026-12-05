@@ -38,4 +38,6 @@ ShellRoot {
     readonly property var bluetoothAgent: BluetoothAgent
     // And the wallpaper picker, for `qs ipc call wallpaper toggle`.
     readonly property var wallpaperPicker: WallpaperPicker
+    // And the calendar, so it syncs (and sends offline changes) in the background.
+    readonly property var calendarService: CalendarService
 }

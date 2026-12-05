@@ -1,9 +1,10 @@
 import QtQuick
 import Quickshell
 import "../../theme"
+import "../../flyouts"
 
 // Vertical clock: hours, a divider glyph, then minutes. The minutes change
-// color through the evening and night.
+// color through the evening and night. Click for the calendar flyout.
 Column {
     id: root
 
@@ -49,5 +50,14 @@ Column {
             else return Theme.highlightBlue
         }
         text: root.pad(root.timeMinutes)
+    }
+
+    // A Column can't hold an anchored MouseArea, so use pointer handlers.
+    HoverHandler { cursorShape: Qt.PointingHandCursor }
+    TapHandler { onTapped: QsWindow.window.toggleFlyout(root, flyoutComponent) }
+
+    Component {
+        id: flyoutComponent
+        CalendarFlyout {}
     }
 }
