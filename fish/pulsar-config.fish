@@ -55,4 +55,4 @@ alias install="sudo pacman -S"
 # Enable services with systemd
 alias enable="sudo systemctl enable --now"
 # Update Pulsar Shell
-alias updatepulsar="./home/cosmic/.PulsarShell/scripts/install.sh"
+alias updatepulsar="exec /home/cosmic/.PulsarShell/scripts/install.sh --update"
