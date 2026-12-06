@@ -10,6 +10,7 @@ local fileManager = "luciole"
 local launcher = "qs ipc call launcher toggle" --quickshell launcher--
 local browser = "zen-browser"
 local ide = "zeditor"
+local pkm = "obsidian"
 local textEditor = "nvim"
 local lockScreen = "qs ipc call lock lock" --quickshell lockscreen--
 local shutDown = "qs ipc call power toggle" --quickshell power menu--
@@ -77,6 +78,7 @@ hl.bind("CTRL + ALT + DELETE", hl.dsp.exec_cmd(shutDown))
 hl.bind(mainMod .. " + ESCAPE", hl.dsp.exec_cmd(lockScreen))
 hl.bind("PRINT", hl.dsp.exec_cmd("hyprshot -m output -z"))
 hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd("hyprshot -m region"))
+hl.bind(mainMod .. " + K", hl.dsp.exec_cmd(pkm))
 
 -----------------------------------
 ------- Multimedia Controls -------
