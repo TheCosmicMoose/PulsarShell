@@ -8,7 +8,7 @@
 local terminal = "kitty"
 local fileManager = "luciole"
 local launcher = "qs ipc call launcher toggle" --quickshell launcher--
-local browser = "zen-browser"
+local browser = "librewolf"
 local ide = "zeditor"
 local pkm = "obsidian"
 local textEditor = "nvim"
