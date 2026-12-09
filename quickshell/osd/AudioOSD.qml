@@ -73,7 +73,7 @@ Scope {
                 radius: Theme.barRadius
                 color: Theme.bgModule
                 border.width: 2
-                border.color: Theme.accentBlue
+                border.color: Theme.highlightBlue
                 border.pixelAligned: true
 
                 RowLayout {

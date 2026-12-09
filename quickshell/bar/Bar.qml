@@ -136,8 +136,8 @@ PanelWindow {
             implicitHeight: loader.implicitHeight + Theme.vertPadding * 2
             radius: Theme.barRadius
             color: Qt.alpha(Theme.bgPrimary, Theme.alphaBG)
-            border.width: 1
-            border.color: Theme.accentGray
+            border.width: 2
+            border.color: Theme.highlightBlue
 
             Loader {
                 id: loader

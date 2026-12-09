@@ -18,8 +18,8 @@ Column {
     property int otherMonWs: 5
 
     // Icons by position. Index 0 is the first workspace on that monitor.
-    readonly property var mainIcons: ["󰚀", "󰙯", "", "", "", ""]
-    readonly property var secIcons:  ["󰚀", "󰙯", "", ""]
+    readonly property var mainIcons: ["", "󰙯", "", "", "", ""]
+    readonly property var secIcons:  ["", "󰙯", "", ""]
     readonly property string fallbackIcon: ""
 
     // This monitor's role, and the workspace range it owns (main: 1-N, secondary: 11-N+10)

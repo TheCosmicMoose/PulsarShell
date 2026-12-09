@@ -87,7 +87,7 @@ PanelWindow {
         radius: Theme.barRadius
         color: Theme.bgPrimary
         border.width: 2
-        border.color: Theme.accentBlue
+        border.color: Theme.highlightBlue
 
         Column {
             anchors.fill: parent
