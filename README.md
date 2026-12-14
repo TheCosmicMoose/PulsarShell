@@ -8,7 +8,7 @@ I used Qwen 3.5 and Claude Opus 5.5 to assist with development, for both debuggi
 ### Pulsar Shell Features
  - Menu Bar optimized for dual monitor setups with per monitor workspaces with their own indicators
  - Theming engine written in Go that uses simple json files for creating themes
-    - Includes Gruvbox, Catpuccin Mocha, Tokyo Night, Nord, and Solarized Dark themes out of the box
+    - Includes Gruvbox, Catpuccin Mocha, Tokyo Night, Nord, Solarized Dark, Everforest Dark, Zenwritten, and Forestbones themes out of the box
     - Theme widget includes a toggle for the bar background for contrast
     - Double clicking the theme widget opens the wallpaper selector that maps to your Pictures/Wallpapers folder.
     - Themes Quickshell, hyprland, kitty, nvim, fastfetch, starship, luciole, and Zen Browser.

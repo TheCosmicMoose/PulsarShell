@@ -1,0 +1,103 @@
+{
+  "name": "Zenwritten",
+  "colors": {
+    "bgPrimary": "#191919",
+    "bgSecondary": "#303030",
+    "bgModule": "#404040",
+
+    "textPrimary": "#c9c9c9",
+    "textSecondary": "#bbbbbb",
+    "textContrast": "#191919",
+    "textBg": "#8e8e8e",
+
+    "accentRed": "#de6e7c",
+    "highlightRed": "#e8838f",
+    "accentOrange": "#b77e64",
+    "highlightOrange": "#d68c67",
+    "accentYellow": "#b79e64",
+    "highlightYellow": "#d6b567",
+    "accentGreen": "#819b69",
+    "highlightGreen": "#8bae68",
+    "accentAqua": "#66a5ad",
+    "highlightAqua": "#65b8c1",
+    "accentBlue": "#6099c0",
+    "highlightBlue": "#61abda",
+    "accentPurple": "#b279a7",
+    "highlightPurple": "#cf86c1",
+    "accentGray": "#5a5a5a",
+    "highlightGray": "#727272",
+
+    "windowBorderActiveStart": "#6099c0",
+    "windowBorderActiveEnd": "#61abda",
+    "windowBorderInactiveStart": "#5a5a5a",
+    "windowBorderInactiveEnd": "#727272",
+
+    "cursorBg": "#61abda",
+    "selectionBg": "#6099c0",
+    "selectionFg": "#191919"
+  },
+  "transparency": {
+    "alphaBarBg": 0.85,
+    "alphaAccent": 0.95,
+    "alphaHighlight": 0.95,
+    "alphaActiveWindow": 1.0,
+    "alphaInactiveWindow": 0.85,
+    "alphaActiveWindowBorder": 1.0,
+    "alphaInactiveWindowBorder": 0.75,
+    "blurRadius": 6,
+    "blurPasses": 2,
+    "borderGradientAngle": 35,
+    "alphaTerminal": 0.85
+  },
+  "font": {
+    "fontFamily": "JetBrainsMono Nerd Font",
+    "fontFamilyAlt": "JetBrainsMono Nerd Font Propo",
+    "fontSizePrimary": 12,
+    "fontSizeLarge": 14,
+    "fontSizeSmall": 10,
+    "fontSizeHeader": 24
+  },
+  "quickshellMetrics": {
+    "barThickness": 48,
+    "barSpacing": 8,
+    "edgeMargin": 8,
+    "yPadding": 16,
+    "xPadding": 16,
+
+    "barButtonWidth": 40,
+    "barButtonHeight": 40,
+    "barButtonHalfHeight": 20,
+
+    "barRadius": 0,
+    "barButtonRadius": 0,
+
+    "animDuration": 100,
+    "animLong": 200,
+    "animShort": 50
+  },
+  "hyprlandMetrics": {
+    "windowBorderWidth": 2,
+    "windowCornerRadius": 0,
+    "gapsIn": 2,
+    "gapsOut": 2
+  },
+  "zenColors": {
+    "zenPrimaryColor": "#303030",
+    "zenBrandingBg": "#191919",
+    "zenBrandingBgReverse": "#bbbbbb",
+    "toolboxTextColor": "#bbbbbb",
+    "toolbarBgTransparent": "#191919",
+    "surfaceSecondary": "#303030",
+    "BorderColor": "#61abda",
+    "tabLabelColor": "#61abda",
+    "personalToolbarColor1": "#bbbbbb",
+    "personalToolbarColor2": "#191919",
+    "browserBg1": "#191919",
+    "browserBg2": "#303030",
+    "workspaceAccent1": "#de6e7c",
+    "workspaceAccent2": "#819b69",
+    "workspaceAccent3": "#6099c0",
+    "workspaceAccent4": "#b279a7",
+    "workspaceAccent5": "#66a5ad"
+  }
+}
