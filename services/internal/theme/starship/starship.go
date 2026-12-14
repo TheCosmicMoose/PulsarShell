@@ -45,7 +45,7 @@ func Render(t *theme.Theme) ([]byte, error) {
 	c := t.Colors
 	//Maps theme colors to starship color slots
 	d := data{
-		Foreground: c.TextPrimary,
+		Foreground: c.BgPrimary,
 		Background: c.BgSecondary,
 		Module:     c.BgModule,
 		Blue:       c.AccentBlue,
