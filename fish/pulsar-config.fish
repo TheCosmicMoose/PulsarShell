@@ -1,6 +1,5 @@
 ## init starship fastfetch and zoxide on starting the terminal
 function fish_greeting
-    fastfetch
 end
 
 starship init fish | source
